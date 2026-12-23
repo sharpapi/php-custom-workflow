@@ -165,6 +165,18 @@ try {
 
 ---
 
+## Links
+
+Learn more about [Custom Workflows](https://sharpapi.com/en/custom-workflows) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [all SharpAPI APIs](https://sharpapi.com/en/catalog)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
